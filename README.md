@@ -27,12 +27,17 @@ Suno is an **optional** execution path. Instrumental pieces, manual composition,
 
 ## Explore the framework
 
-- [Project Directions](docs/project-directions.md) — the canonical Discovery, Materiality Gate, QA, authority and synchronization rules.
+- [Project Directions](docs/project-directions.md) — the canonical Discovery, Materiality Gate, QA, Dream, Doctor, authority and synchronization rules.
+- [Repository Doctor](docs/repository-doctor.md) — optional deterministic structural checks and usage; creative judgment still requires the framework's QA.
 - [Music & Song Framework](docs/music-song-framework.md) — architecture of meaning, musical dimensions, briefs, composition craft and review.
 - [Architecture of Meaning — Idea Bank](docs/meaning-architecture-examples.md) — optional inspiration for different ways a piece can mean or simply *be*.
 - [Suno Adapter](docs/adapters/suno.md) — optional generation fields, output channels and tool-specific QA.
 - [Campaign Profile Template](templates/campaign-profile.md) — a starting point for an independent artist or project.
 - [Contributing](CONTRIBUTING.md) — how to improve the reusable framework.
+
+## Maintain your workflow
+
+Ask your assistant to run **Doctor** to diagnose current repository or integration defects, **Dream** to review learnings and propose improvements, or both together. These are audits, not automatic edits. See [Project Directions](docs/project-directions.md) for their governing behavior.
 
 ## Framework vs. your campaign
 

@@ -15,11 +15,11 @@ You may share and adapt licensed documentation for any purpose, including commer
 
 **CC BY 4.0 applies to:**
 - `README.md` and `CONTRIBUTING.md`;
-- `docs/project-directions.md`, `docs/music-song-framework.md`, `docs/meaning-architecture-examples.md`, `docs/framework-boundaries.md`, `docs/separation-runbook.md` and `docs/qa-separation-20261010.md`;
+- `docs/project-directions.md`, `docs/music-song-framework.md`, `docs/meaning-architecture-examples.md`, `docs/framework-boundaries.md`, `docs/separation-runbook.md`, `docs/qa-separation-20261010.md` and `docs/repository-doctor.md`;
 - documentation in `docs/adapters/` including `docs/adapters/suno.md`;
 - human-readable creative starter templates under `templates/` unless separately labeled.
 
-**MIT applies only to software/scripts/source code**, if present or added and explicitly covered by the [MIT LICENSE](LICENSE), not to the prose documents listed above.
+**MIT applies to software/scripts/source code (including `tools/`, `tests/` and workflow configuration under `.github/workflows/`) under the [MIT LICENSE](LICENSE), not to the prose documents listed above.
 
 **Not licensed by this notice:**
 - the original music, lyrics, compositions, recordings, audio, photos, images, private creative materials and dossiers owned by external campaign repositories;

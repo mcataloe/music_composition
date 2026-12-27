@@ -1,0 +1,19 @@
+name: Repository Doctor
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  doctor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Inspect framework
+        run: python3 tools/doctor.py framework --root .

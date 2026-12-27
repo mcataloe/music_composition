@@ -17,7 +17,7 @@ This project welcomes proposals that make music creation and review more useful 
 2. Show the smallest coherent modification; link to existing rules rather than copying detailed procedures into several files.
 3. Explain the material tradeoff and whether the rule applies universally or only to an adapter/example.
 4. Test on two very different campaigns (e.g. lyric-based family catalog and instrumental/experimental work) to catch accidental universal constraints.
-5. Run the applicable QA and inspect links, override semantics, stopping conditions and de-duplication before proposing to merge.
+5. Run the applicable QA and inspect links, override semantics, stopping conditions and de-duplication before proposing to merge. Run the [repository Doctor checks](docs/repository-doctor.md), including their tests; record any limitations.
 6. Clearly identify which claims need generation, performance, listening or external evidence and mark them conditional rather than inventing proof.
 
 See [Project Directions](docs/project-directions.md), [Framework Boundaries](docs/framework-boundaries.md), and the [Music & Song Framework](docs/music-song-framework.md) for canonical behavior.
