@@ -416,7 +416,7 @@ Choose **Lite** for straightforward or exploratory projects, **Full** for comple
 - Genre or musical language, rhythmic or harmonic character when relevant;
 - Hook, gesture or motif, if any;
 - Ensemble, vocal or instrumental design as applicable;
-- Key constraints, open questions and evidence needed for review.
+- Key constraints, open questions, and essential audible/performance effects (if any) with evidence needed for review.
 
 ### Full Brief extensions (only when material)
 - Secondary emotions, perspective and any intentionally unresolved tension;
@@ -426,7 +426,7 @@ Choose **Lite** for straightforward or exploratory projects, **Full** for comple
 - Phrase, language, humor, participation, ambiguity and variation when present;
 - Target length or duration only where consequential;
 - Motif/callback design, stylistic renovation and influences;
-- Tool-neutral execution plan, risk, QA evidence and approval record.
+- Tool-neutral execution plan, risk, QA evidence and approval record; identify the few **load-bearing audible or performance effects**, where applicable, that would materially affect success if absent, and how to test them. Record only effects that are important to the chosen intention.
 
 The artistic brief owns the **intent**; a generator/DAW/performance **adapter** owns the mechanism used to execute it.
 
@@ -446,7 +446,7 @@ Use evaluation to prioritize exploration, **not to automate musical taste**. Do 
 3. Resolve the campaign-selected audience and applicable hard constraints.
 4. Prepare the minimum useful Lite or Full Brief.
 5. Draft music, lyrics, score, instrumental texture or production plan as relevant.
-6. Convert the approved brief to a **tool-specific execution package only if a tool requires it**, using an optional adapter such as [Suno](adapters/suno.md). When lyrics are drafted for the first time, this step happens **in the same delivery as step 5**, not later (see the gate below).
+6. Convert the approved brief to a **tool-specific execution package only if a tool requires it**, using an optional adapter such as [Suno](adapters/suno.md). When the initial package gate below applies, deliver its applicable fields **in the same delivery as step 5**, not later.
 7. Run correctness QA and creative QA on the entire applicable package.
 8. Perform, generate, record or test and **listen to the actual result** when listening is possible.
 9. Revise material defects and check the complete package after material changes.
@@ -454,12 +454,14 @@ Use evaluation to prioritize exploration, **not to automate musical taste**. Do 
 
 ### Initial package completeness — hard gate
 
-When lyrics are **first drafted** for a work, the same delivery must include everything needed to execute and present the work:
+When lyrics are **first drafted** for a work, the same delivery must include the applicable companion parts, based on the approved execution and presentation intent:
 
-- the **execution configuration** for the selected tool, plus any companion fields that tool's adapter requires (for Suno: the style/production instructions and the control configuration);
-- a **publication caption**, which is listener-facing descriptive copy as defined by the selected adapter, or 500 characters or fewer when no adapter defines it.
+- the **execution configuration** for the selected generator or tool when required, plus any companion fields its adapter requires (for Suno: the style/production instructions and control configuration);
+- a **publication caption** when a publication/share destination, selected adapter or campaign explicitly requires it. It is listener-facing descriptive copy as defined by the destination or adapter; absent a stated limit, 500 characters is a practical default, not a universal constraint.
 
-If no tool has been selected yet, deliver the caption and state that the configuration waits on tool selection. A first lyric delivery that is missing any required part is a `Must fix` finding: it cannot receive **PASS** or **CONDITIONAL PASS**, whatever the lyric quality. Later revisions may return only the parts they change, as long as the work's full current package exists in its record.
+If a generator is planned but not yet selected, state that its configuration awaits selection; do not invent controls. For manual/private writing with no selected generator or publication intent, a caption and generator configuration are not mandatory unless the campaign chooses them. A first lyric delivery missing any *applicable* required part is a `Must fix` finding and cannot receive **PASS** or **CONDITIONAL PASS**. A legitimately deferred tool selection is a stated dependency, not a missing invented field. Later revisions may return only changed parts when the complete applicable current package exists in the work's record. A new generation or publication must use a package checked against its current brief, adapter and applicable gates; do not retroactively fail historical work merely because the rules changed.
+
+For repositories using automated [Doctor tooling](repository-doctor.md), record applicable package section references when the initial package is saved, rather than duplicating lyrics or configuration. A structural check cannot replace creative or listening QA.
 
 ### Correctness QA — hard checks
 
@@ -477,7 +479,9 @@ If no tool has been selected yet, deliver the caption and state that the configu
 - Does each section or event have a purpose? Is repetition deliberately stable, evolving or disruptive?
 - Where appropriate, could a generic line become a vivid image? Where abstraction is the goal, is it retained?
 - Is the emotional turn, bridge, resolution or interpretive layer earned **if one exists**?
-- Are harmony, meter, lyric phrasing, instrumentation and production credible in the chosen idiom?
+- Are harmony, meter, instrumentation and production credible in the chosen idiom?
+- For vocal work, pressure-test **prosody and phrasing**: natural word stress, phrase length relative to tempo and groove, breath and meaningful space, syllable distribution, sustained vowels or purposeful melisma, and the balance of lyrical complexity with musical delivery. Preserve specificity and expressive character; neither minimum word count nor any fixed syllable target is a universal requirement. If no melody/recording exists, identify what must be tested in performance rather than certifying singability on paper.
+- Identify load-bearing audible/performance effects (e.g., a motif transformation, structural change, intelligible reveal, deliberate silence or ending) when the intention depends on them. Define observable success and distinguish a missing essential effect from an optional production preference. Do not turn illustrative effects into a universal checklist.
 - Does the work offer a perceptible listener foothold at the degree the campaign intends?
 - Are awkwardness and irregularity deliberate character or fixable problems?
 - Has editing stripped away distinctiveness?
@@ -494,7 +498,7 @@ Listen or otherwise inspect the artifact itself, not merely its brief. Note what
 
 ### Assistant listening QA
 
-When the session has a tool that can listen to or analyze a render (the selected adapter names it), the assistant must run a structured listening pass on **every take before presenting it**, and report findings per take alongside the links. Ask about the brief's audio-dependent checks, which are the open `Test in execution/listening` findings plus structure, phrasing density, intended effects (spoken lines, modulations, endings), added or missing words and sections, delivery register, intelligibility of load-bearing lines, and mix artifacts. Record the results in the campaign dossier.
+When the session has a tool that can listen to or analyze a render (the selected adapter names it), the assistant must run a structured listening pass on **every take before presenting it**, and report findings per take alongside the links. Ask about the brief's audio-dependent checks, including open `Test in execution/listening` findings, load-bearing effects defined for this work (observed present/absent/uncertain with supporting evidence), and applicable structure, stress, breathing, phrasing density, added or missing words/sections, delivery register, intelligibility, and mix artifacts. Record the results in the campaign dossier.
 
 The pass is evidence from a model, not ground truth. Treat its findings as `Should fix` or `Test in execution/listening` until the songwriter confirms them. It supplements the songwriter's own listening and never replaces it, and it cannot judge whether the work achieves its intended effect on a real audience. If no such tool is available, say that the takes have not been listened to by the assistant.
 

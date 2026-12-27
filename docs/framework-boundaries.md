@@ -7,22 +7,23 @@
 - **`mcataloe/music_composition`:** reusable, audience-neutral and genre-neutral composition methodology, meaning architectures, musical design dimensions, Discovery and Materiality Gate, QA criteria, templates, and optional generator adapters.
 - **`mcataloe/music_campaign`:** the songwriter's private creative campaign, including creative profile, intended audience and catalog balance, song concepts, dossiers, personal inspiration/provenance, working lyrics, generation packages, listening feedback, and portfolio status.
 - **Other campaigns:** independent consumers of the same composition framework. A new campaign must be usable without importing the author's family-life defaults or musical taste.
-- **Dependency direction:** campaigns depend on a released framework; the framework never depends on a particular campaign or its private files.
+- **Dependency direction:** campaigns depend on a reviewed framework release or immutable commit; the framework never depends on a particular campaign or its private files.
 
-This is the *approved target model*, not a claim that the present repository content has already been separated.
+This is the approved ownership model. See the dated separation QA for evidence of the original migration; current state must be checked directly.
 
 ## Canonical ownership after migration
 
 | Concern | Canonical owner |
 | --- | --- |
-| Discovery question protocol; Materiality Gate; artifact-appropriate QA outcomes and stopping criteria | Composition: `docs/project-directions.md` |
-| Reusable songwriting craft, architecture of meaning, musical dimensions, song briefs, pre-/post-generation review | Composition: `docs/music-song-framework.md` |
+| Discovery question protocol; Materiality Gate; QA, Dream and Doctor activation and reporting | Composition: `docs/project-directions.md` |
+| Reusable songwriting craft, architecture of meaning, musical dimensions, song briefs, pre-/post-generation review (including music QA stopping criteria) | Composition: `docs/music-song-framework.md` |
 | Generic or invented idea examples (not required personal song excerpts) | Composition: `docs/meaning-architecture-examples.md` |
 | Tool-specific generator controls, limits, syntax, and export channels | Composition: optional adapter, e.g. `docs/adapters/suno.md` |
 | Campaign objectives, personal artistic preferences, age and content boundaries, creative defaults, catalog balance | Campaign: creative profile |
 | Actual concepts, song backlog/status, lyrics, arrangements, drafts, dossier decisions, family provenance, releases | Campaign: `docs/potential-songs.md`, `docs/songs/`, campaign-specific files |
 | Campaign-specific application of a general scoring method | Campaign profile/configuration; general scoring methodology remains in Composition |
 | Repository navigation | Each repository's own `README.md` |
+| Optional deterministic repository validation | Composition: [Doctor tooling](repository-doctor.md); campaign-specific catalog rules and configuration remain in the campaign |
 
 **Extraction rule:** Place reusable *methods* in Composition and user/campaign *chosen values* in Campaign. A rule does not become universally valid merely because it was discovered while making a personal song. Conversely, a principle discovered during personal work can be promoted once generalized and checked.
 

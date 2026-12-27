@@ -69,6 +69,28 @@ For each material Discovery question that presents alternatives, preserve the so
 
 The purpose is to let the songwriter form an instinct, contrast it with an argued recommendation, and make an informed choice. Do not replace the songwriter's decision with the assistant's default. Apply this order independently to each material question and preserve the existing Materiality Gate and five-questions-per-round ceiling.
 
+### Doctor
+
+**Doctor** is a bounded, evidence-based health audit of the applicable framework, campaign or integration. It diagnoses current defects; it is not a creative rewrite or a substitute for song QA.
+
+1. Establish scope, current repository revisions, visibility/ownership and the campaign's immutable framework dependency (if any). Consult canonical files, not memory. Respect private boundaries and distinguish historical evidence from active instructions.
+2. Inspect repository structure, internal references, ruleset duplication/conflicts, catalog and dossier state, applicable package completeness, and dependency compatibility. Run available structural checks (see [Doctor tooling](repository-doctor.md)); verify findings against source files and actual execution evidence when relevant.
+3. Report confirmed defects, intentional exceptions, risks/unverified checks, and the smallest corrective actions with priorities, owners and evidence. Use the QA outcome definitions above for the audited scope; an unavailable material check is not a pass.
+4. Report what was checked, which revisions were inspected, what was not verified, and the next actions. Stop when material checks are exhausted; apply the Materiality Gate to further investigation.
+
+Doctor diagnoses and recommends by default. Repair, PR creation, merges, dependency upgrades, publication and other state changes require authority under the existing hierarchy and repository lifecycle; an audit alone is not permission to change anything.
+
+### Dream
+
+**Dream** is a reflective, evidence-led review for improving future creative and project work. It can follow Doctor or operate independently.
+
+1. Review relevant accessible decisions, feedback, execution/listening results, recurring corrections and current instructions. Separate direct evidence from inferences and distinguish campaign-specific learning from transferable methodology.
+2. Identify meaningful recurring patterns, redundant or stale instructions, and opportunities to improve the creative workflow. Test proposals against contrary examples, current authority, portability and materiality; do not invent a rule from an unverified observation.
+3. For each proposal, recommend **add, update, consolidate, retain or retire**, identify its canonical owner, evidence, tradeoffs and a practical verification case. Preserve valuable artistic flexibility and prefer consolidating existing rules over adding process.
+4. Report proposals and unresolved evidence; stop when further suggestions would not materially improve decisions or work. Dream is proposal-only unless changes are separately authorized. Approved changes follow the same synchronization, QA and repository lifecycle as any other durable rule.
+
+A combined Dream and Doctor reports diagnosed defects separately from improvement proposals. Neither command creates a second approval policy or relaxes privacy, override, Discovery or QA rules.
+
 ### Materiality Gate
 
 The **Materiality Gate** determines whether a question is worth asking.
@@ -119,6 +141,6 @@ If repository instructions disagree about how an action should be triggered, ove
 
 ## 5. Operating principle
 
-Use the repository to preserve continuity, Discovery to determine what matters, the Materiality Gate to control questioning, and QA to prevent avoidable defects.
+Use the repository to preserve continuity, Discovery to determine what matters, the Materiality Gate to control questioning, QA to prevent avoidable defects, Doctor to diagnose drift, and Dream to propose evidence-based improvements.
 
 The goal is not process for its own sake. The goal is sound creative decisions, durable project knowledge, and checked work.
